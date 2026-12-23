@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.5683962264150944,
+  "ece": 0.05284686749742466,
+  "brier": 0.5711075859945911,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 1,
+      "accuracy": 1.0,
+      "confidence": 0.26190081238746643
+    },
+    {
+      "bin": 4,
+      "count": 66,
+      "accuracy": 0.3484848484848485,
+      "confidence": 0.3119984684568463
+    },
+    {
+      "bin": 5,
+      "count": 182,
+      "accuracy": 0.34615384615384615,
+      "confidence": 0.369503344644557
+    },
+    {
+      "bin": 6,
+      "count": 150,
+      "accuracy": 0.4266666666666667,
+      "confidence": 0.43104264477888743
+    },
+    {
+      "bin": 7,
+      "count": 128,
+      "accuracy": 0.46875,
+      "confidence": 0.49971337243914604
+    },
+    {
+      "bin": 8,
+      "count": 107,
+      "accuracy": 0.4766355140186916,
+      "confidence": 0.5679357152118861
+    },
+    {
+      "bin": 9,
+      "count": 100,
+      "accuracy": 0.48,
+      "confidence": 0.6351811045408249
+    },
+    {
+      "bin": 10,
+      "count": 121,
+      "accuracy": 0.6528925619834711,
+      "confidence": 0.7037066147347127
+    },
+    {
+      "bin": 11,
+      "count": 106,
+      "accuracy": 0.660377358490566,
+      "confidence": 0.7681686147203985
+    },
+    {
+      "bin": 12,
+      "count": 109,
+      "accuracy": 0.8073394495412844,
+      "confidence": 0.8355167437037196
+    },
+    {
+      "bin": 13,
+      "count": 134,
+      "accuracy": 0.8507462686567164,
+      "confidence": 0.9006042493813073
+    },
+    {
+      "bin": 14,
+      "count": 68,
+      "accuracy": 0.9117647058823529,
+      "confidence": 0.9498793833396014
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.7439017649371067,
+    "median": 0.757134,
+    "share_below_0.5": 0.03459119496855346
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/stress_brier_l5_s42/snapshots/step_000120",
+  "compute_dtype": "bf16",
+  "wall_seconds": 206.7,
+  "subset": "all"
+}

@@ -1,0 +1,1 @@
+There are no experimental results yet. Generated model metrics, logits and adapter weights are saved to `outputs/`, which is gitignored. Copy small, verified aggregate results into `experiments.csv` when runs finish.

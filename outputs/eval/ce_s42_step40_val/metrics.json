@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.5526729559748428,
+  "ece": 0.038653947904987156,
+  "brier": 0.5783136940871498,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 1,
+      "accuracy": 0.0,
+      "confidence": 0.26190081238746643
+    },
+    {
+      "bin": 4,
+      "count": 114,
+      "accuracy": 0.2719298245614035,
+      "confidence": 0.31122789257451106
+    },
+    {
+      "bin": 5,
+      "count": 201,
+      "accuracy": 0.34328358208955223,
+      "confidence": 0.3660783057485647
+    },
+    {
+      "bin": 6,
+      "count": 185,
+      "accuracy": 0.3891891891891892,
+      "confidence": 0.4305058993197776
+    },
+    {
+      "bin": 7,
+      "count": 137,
+      "accuracy": 0.5620437956204379,
+      "confidence": 0.5011558906875387
+    },
+    {
+      "bin": 8,
+      "count": 105,
+      "accuracy": 0.5142857142857142,
+      "confidence": 0.5639725940568107
+    },
+    {
+      "bin": 9,
+      "count": 106,
+      "accuracy": 0.6509433962264151,
+      "confidence": 0.6323472171459558
+    },
+    {
+      "bin": 10,
+      "count": 107,
+      "accuracy": 0.6822429906542056,
+      "confidence": 0.6967423329843538
+    },
+    {
+      "bin": 11,
+      "count": 105,
+      "accuracy": 0.8095238095238095,
+      "confidence": 0.7668731797309148
+    },
+    {
+      "bin": 12,
+      "count": 101,
+      "accuracy": 0.7920792079207921,
+      "confidence": 0.8333752568405454
+    },
+    {
+      "bin": 13,
+      "count": 91,
+      "accuracy": 0.8461538461538461,
+      "confidence": 0.8955014662428217
+    },
+    {
+      "bin": 14,
+      "count": 19,
+      "accuracy": 0.8421052631578947,
+      "confidence": 0.9462826251983643
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.7906761713836475,
+    "median": 0.791349,
+    "share_below_0.5": 0.0015723270440251573
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/ce_s42/snapshots/step_000040",
+  "compute_dtype": "bf16",
+  "wall_seconds": 141.73,
+  "subset": "all"
+}

@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.6045597484276729,
+  "ece": 0.03343440470455579,
+  "brier": 0.508178431194362,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 2,
+      "accuracy": 0.0,
+      "confidence": 0.2611002177000046
+    },
+    {
+      "bin": 4,
+      "count": 100,
+      "accuracy": 0.27,
+      "confidence": 0.3102850487828255
+    },
+    {
+      "bin": 5,
+      "count": 196,
+      "accuracy": 0.3877551020408163,
+      "confidence": 0.369109466976049
+    },
+    {
+      "bin": 6,
+      "count": 163,
+      "accuracy": 0.5521472392638037,
+      "confidence": 0.43572122059716767
+    },
+    {
+      "bin": 7,
+      "count": 164,
+      "accuracy": 0.4878048780487805,
+      "confidence": 0.5019397537519292
+    },
+    {
+      "bin": 8,
+      "count": 127,
+      "accuracy": 0.5669291338582677,
+      "confidence": 0.5670378921538826
+    },
+    {
+      "bin": 9,
+      "count": 102,
+      "accuracy": 0.6470588235294118,
+      "confidence": 0.6289940856251062
+    },
+    {
+      "bin": 10,
+      "count": 86,
+      "accuracy": 0.7093023255813954,
+      "confidence": 0.6978348334168278
+    },
+    {
+      "bin": 11,
+      "count": 93,
+      "accuracy": 0.8064516129032258,
+      "confidence": 0.7648947597831808
+    },
+    {
+      "bin": 12,
+      "count": 65,
+      "accuracy": 0.8923076923076924,
+      "confidence": 0.8373515385847825
+    },
+    {
+      "bin": 13,
+      "count": 95,
+      "accuracy": 0.9263157894736842,
+      "confidence": 0.9003632614487096
+    },
+    {
+      "bin": 14,
+      "count": 79,
+      "accuracy": 0.9620253164556962,
+      "confidence": 0.9584467727926713
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.9821964064465397,
+    "median": 0.984472,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/ce_s42/snapshots/step_000636",
+  "compute_dtype": "bf16",
+  "wall_seconds": 202.21,
+  "subset": "all"
+}

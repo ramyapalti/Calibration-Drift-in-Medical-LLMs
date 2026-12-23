@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.6124213836477987,
+  "ece": 0.08752290466390317,
+  "brier": 0.5152550664229809,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 2,
+      "accuracy": 0.0,
+      "confidence": 0.265604704618454
+    },
+    {
+      "bin": 4,
+      "count": 28,
+      "accuracy": 0.21428571428571427,
+      "confidence": 0.31293086814028875
+    },
+    {
+      "bin": 5,
+      "count": 82,
+      "accuracy": 0.3170731707317073,
+      "confidence": 0.36995648283783983
+    },
+    {
+      "bin": 6,
+      "count": 126,
+      "accuracy": 0.3888888888888889,
+      "confidence": 0.4352857148836529
+    },
+    {
+      "bin": 7,
+      "count": 112,
+      "accuracy": 0.4375,
+      "confidence": 0.4999710877559015
+    },
+    {
+      "bin": 8,
+      "count": 93,
+      "accuracy": 0.5161290322580645,
+      "confidence": 0.5665010732989157
+    },
+    {
+      "bin": 9,
+      "count": 110,
+      "accuracy": 0.5272727272727272,
+      "confidence": 0.6308601314371283
+    },
+    {
+      "bin": 10,
+      "count": 118,
+      "accuracy": 0.5338983050847458,
+      "confidence": 0.7001065637095499
+    },
+    {
+      "bin": 11,
+      "count": 102,
+      "accuracy": 0.6176470588235294,
+      "confidence": 0.7675056025093677
+    },
+    {
+      "bin": 12,
+      "count": 119,
+      "accuracy": 0.6974789915966386,
+      "confidence": 0.8325781762099066
+    },
+    {
+      "bin": 13,
+      "count": 148,
+      "accuracy": 0.7972972972972973,
+      "confidence": 0.9006869390204146
+    },
+    {
+      "bin": 14,
+      "count": 232,
+      "accuracy": 0.9310344827586207,
+      "confidence": 0.9676760229571112
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.9814063891509427,
+    "median": 0.984883,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/brier_l5_s42/snapshots/step_000620",
+  "compute_dtype": "bf16",
+  "wall_seconds": 208.26,
+  "subset": "all"
+}

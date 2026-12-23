@@ -1,0 +1,13 @@
+# Unpinned prototype requirements: freeze working versions on the GPU VM after smoke tests.
+torch>=2.4
+transformers>=4.55
+accelerate>=1.0
+peft>=0.16
+bitsandbytes>=0.46
+datasets>=3.0
+huggingface_hub>=0.34
+numpy>=1.26
+matplotlib>=3.8
+sentencepiece>=0.2
+protobuf>=4.25
+pytest>=8.0

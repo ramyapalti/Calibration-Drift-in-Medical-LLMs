@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.5495283018867925,
+  "ece": 0.03221649212657281,
+  "brier": 0.5791663076724859,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 1,
+      "accuracy": 0.0,
+      "confidence": 0.26586389541625977
+    },
+    {
+      "bin": 4,
+      "count": 114,
+      "accuracy": 0.23684210526315788,
+      "confidence": 0.3130796201396407
+    },
+    {
+      "bin": 5,
+      "count": 184,
+      "accuracy": 0.3423913043478261,
+      "confidence": 0.3666640408337116
+    },
+    {
+      "bin": 6,
+      "count": 187,
+      "accuracy": 0.40641711229946526,
+      "confidence": 0.42873847388966196
+    },
+    {
+      "bin": 7,
+      "count": 119,
+      "accuracy": 0.47058823529411764,
+      "confidence": 0.4990119480786203
+    },
+    {
+      "bin": 8,
+      "count": 106,
+      "accuracy": 0.5471698113207547,
+      "confidence": 0.5671285199669173
+    },
+    {
+      "bin": 9,
+      "count": 102,
+      "accuracy": 0.6078431372549019,
+      "confidence": 0.6345531619062611
+    },
+    {
+      "bin": 10,
+      "count": 97,
+      "accuracy": 0.6907216494845361,
+      "confidence": 0.69888509917505
+    },
+    {
+      "bin": 11,
+      "count": 121,
+      "accuracy": 0.743801652892562,
+      "confidence": 0.7670762287683723
+    },
+    {
+      "bin": 12,
+      "count": 95,
+      "accuracy": 0.8105263157894737,
+      "confidence": 0.8316142659438284
+    },
+    {
+      "bin": 13,
+      "count": 121,
+      "accuracy": 0.8347107438016529,
+      "confidence": 0.8991352846799803
+    },
+    {
+      "bin": 14,
+      "count": 25,
+      "accuracy": 0.88,
+      "confidence": 0.9501155519485474
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.7721665707547176,
+    "median": 0.776892,
+    "share_below_0.5": 0.006289308176100629
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/brier_l5_s42/snapshots/step_000040",
+  "compute_dtype": "bf16",
+  "wall_seconds": 198.91,
+  "subset": "all"
+}

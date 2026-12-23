@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.60062893081761,
+  "ece": 0.09227491915225981,
+  "brier": 0.5252047094481574,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 2,
+      "accuracy": 0.5,
+      "confidence": 0.2575662136077881
+    },
+    {
+      "bin": 4,
+      "count": 35,
+      "accuracy": 0.4,
+      "confidence": 0.31280397517340525
+    },
+    {
+      "bin": 5,
+      "count": 94,
+      "accuracy": 0.32978723404255317,
+      "confidence": 0.3690696846931539
+    },
+    {
+      "bin": 6,
+      "count": 104,
+      "accuracy": 0.36538461538461536,
+      "confidence": 0.43626345980625886
+    },
+    {
+      "bin": 7,
+      "count": 132,
+      "accuracy": 0.38636363636363635,
+      "confidence": 0.5006991968010411
+    },
+    {
+      "bin": 8,
+      "count": 113,
+      "accuracy": 0.48672566371681414,
+      "confidence": 0.5674785707904174
+    },
+    {
+      "bin": 9,
+      "count": 109,
+      "accuracy": 0.5045871559633027,
+      "confidence": 0.6325933419236349
+    },
+    {
+      "bin": 10,
+      "count": 99,
+      "accuracy": 0.5353535353535354,
+      "confidence": 0.6979111589566626
+    },
+    {
+      "bin": 11,
+      "count": 111,
+      "accuracy": 0.6846846846846847,
+      "confidence": 0.763990209446297
+    },
+    {
+      "bin": 12,
+      "count": 118,
+      "accuracy": 0.7627118644067796,
+      "confidence": 0.8331615601555776
+    },
+    {
+      "bin": 13,
+      "count": 171,
+      "accuracy": 0.7543859649122807,
+      "confidence": 0.9019034609459994
+    },
+    {
+      "bin": 14,
+      "count": 184,
+      "accuracy": 0.9293478260869565,
+      "confidence": 0.9628711841676546
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.9846180872641497,
+    "median": 0.986639,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/brier_l1_s42/snapshots/step_000480",
+  "compute_dtype": "bf16",
+  "wall_seconds": 201.96,
+  "subset": "all"
+}

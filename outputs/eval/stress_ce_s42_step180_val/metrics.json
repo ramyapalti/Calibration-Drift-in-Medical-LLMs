@@ -1,0 +1,87 @@
+{
+  "n": 1272,
+  "accuracy": 0.5731132075471698,
+  "ece": 0.18447120480661122,
+  "brier": 0.6207662756612432,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 4,
+      "count": 31,
+      "accuracy": 0.1935483870967742,
+      "confidence": 0.309188288065695
+    },
+    {
+      "bin": 5,
+      "count": 76,
+      "accuracy": 0.4473684210526316,
+      "confidence": 0.3700575452101858
+    },
+    {
+      "bin": 6,
+      "count": 95,
+      "accuracy": 0.4105263157894737,
+      "confidence": 0.4312429591229087
+    },
+    {
+      "bin": 7,
+      "count": 92,
+      "accuracy": 0.3804347826086957,
+      "confidence": 0.5034644396408744
+    },
+    {
+      "bin": 8,
+      "count": 70,
+      "accuracy": 0.5285714285714286,
+      "confidence": 0.5640390293938773
+    },
+    {
+      "bin": 9,
+      "count": 95,
+      "accuracy": 0.47368421052631576,
+      "confidence": 0.634593961740795
+    },
+    {
+      "bin": 10,
+      "count": 59,
+      "accuracy": 0.4406779661016949,
+      "confidence": 0.7006836927543252
+    },
+    {
+      "bin": 11,
+      "count": 81,
+      "accuracy": 0.43209876543209874,
+      "confidence": 0.7669612522478457
+    },
+    {
+      "bin": 12,
+      "count": 121,
+      "accuracy": 0.47107438016528924,
+      "confidence": 0.8339076441181593
+    },
+    {
+      "bin": 13,
+      "count": 182,
+      "accuracy": 0.5824175824175825,
+      "confidence": 0.9042768838641407
+    },
+    {
+      "bin": 14,
+      "count": 370,
+      "accuracy": 0.8351351351351352,
+      "confidence": 0.9680689835870588
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.9170307570754701,
+    "median": 0.925135,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/stress_ce_s42/snapshots/step_000180",
+  "compute_dtype": "bf16",
+  "wall_seconds": 199.99,
+  "subset": "all"
+}

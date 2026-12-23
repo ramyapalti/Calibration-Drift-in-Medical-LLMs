@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.5974842767295597,
+  "ece": 0.1427970515716376,
+  "brier": 0.5464938797347271,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 1,
+      "accuracy": 0.0,
+      "confidence": 0.265604704618454
+    },
+    {
+      "bin": 4,
+      "count": 20,
+      "accuracy": 0.2,
+      "confidence": 0.3138559877872467
+    },
+    {
+      "bin": 5,
+      "count": 66,
+      "accuracy": 0.2727272727272727,
+      "confidence": 0.37590743240081903
+    },
+    {
+      "bin": 6,
+      "count": 103,
+      "accuracy": 0.3883495145631068,
+      "confidence": 0.4373691345302804
+    },
+    {
+      "bin": 7,
+      "count": 103,
+      "accuracy": 0.3300970873786408,
+      "confidence": 0.5006864198203226
+    },
+    {
+      "bin": 8,
+      "count": 93,
+      "accuracy": 0.44086021505376344,
+      "confidence": 0.5645117971204943
+    },
+    {
+      "bin": 9,
+      "count": 93,
+      "accuracy": 0.5483870967741935,
+      "confidence": 0.6298900079983537
+    },
+    {
+      "bin": 10,
+      "count": 84,
+      "accuracy": 0.4523809523809524,
+      "confidence": 0.698130842475664
+    },
+    {
+      "bin": 11,
+      "count": 91,
+      "accuracy": 0.5384615384615384,
+      "confidence": 0.7679813595918509
+    },
+    {
+      "bin": 12,
+      "count": 114,
+      "accuracy": 0.7105263157894737,
+      "confidence": 0.8331088402815032
+    },
+    {
+      "bin": 13,
+      "count": 154,
+      "accuracy": 0.6298701298701299,
+      "confidence": 0.9027419957247648
+    },
+    {
+      "bin": 14,
+      "count": 350,
+      "accuracy": 0.8771428571428571,
+      "confidence": 0.9716005000046322
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.9793361847484275,
+    "median": 0.982918,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/brier_l5_s42_2ep/snapshots/step_000960",
+  "compute_dtype": "bf16",
+  "wall_seconds": 198.16,
+  "subset": "all"
+}

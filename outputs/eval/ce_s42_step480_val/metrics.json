@@ -1,0 +1,93 @@
+{
+  "n": 1272,
+  "accuracy": 0.610062893081761,
+  "ece": 0.0846205070474238,
+  "brier": 0.5214576564671478,
+  "n_bins": 15,
+  "bins": [
+    {
+      "bin": 3,
+      "count": 4,
+      "accuracy": 0.25,
+      "confidence": 0.26310984045267105
+    },
+    {
+      "bin": 4,
+      "count": 28,
+      "accuracy": 0.39285714285714285,
+      "confidence": 0.30728975044829504
+    },
+    {
+      "bin": 5,
+      "count": 89,
+      "accuracy": 0.39325842696629215,
+      "confidence": 0.36633848038952005
+    },
+    {
+      "bin": 6,
+      "count": 121,
+      "accuracy": 0.34710743801652894,
+      "confidence": 0.4355834678184888
+    },
+    {
+      "bin": 7,
+      "count": 116,
+      "accuracy": 0.4051724137931034,
+      "confidence": 0.5002720135039297
+    },
+    {
+      "bin": 8,
+      "count": 123,
+      "accuracy": 0.5284552845528455,
+      "confidence": 0.5646936830466356
+    },
+    {
+      "bin": 9,
+      "count": 115,
+      "accuracy": 0.5304347826086957,
+      "confidence": 0.6315124076345693
+    },
+    {
+      "bin": 10,
+      "count": 105,
+      "accuracy": 0.5333333333333333,
+      "confidence": 0.7027387931233361
+    },
+    {
+      "bin": 11,
+      "count": 107,
+      "accuracy": 0.719626168224299,
+      "confidence": 0.7681952948882201
+    },
+    {
+      "bin": 12,
+      "count": 119,
+      "accuracy": 0.7226890756302521,
+      "confidence": 0.8384455873184845
+    },
+    {
+      "bin": 13,
+      "count": 153,
+      "accuracy": 0.7516339869281046,
+      "confidence": 0.9033539330258089
+    },
+    {
+      "bin": 14,
+      "count": 192,
+      "accuracy": 0.9375,
+      "confidence": 0.9635522595296303
+    }
+  ],
+  "letter_mass": {
+    "mean": 0.987464839622643,
+    "median": 0.989079,
+    "share_below_0.5": 0.0
+  },
+  "dataset": "medqa",
+  "split": "validation",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "adapter": "/runs/ce_s42/snapshots/step_000480",
+  "compute_dtype": "bf16",
+  "wall_seconds": 142.98,
+  "subset": "all"
+}
